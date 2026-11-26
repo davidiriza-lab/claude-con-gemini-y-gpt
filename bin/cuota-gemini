@@ -51,6 +51,10 @@ def semaforo(pct: int) -> str:
 
 def main() -> int:
     if not Path(AGY).exists():
+        if "--json" in sys.argv:
+            import json
+            print(json.dumps({"ok": False, "ventanas": [], "error": "No encontré Antigravity CLI (agy)"}))
+            return 1
         print("No encontré Antigravity CLI (agy). Instálalo con:")
         print("  curl -fsSL https://antigravity.google/cli/install.sh | bash")
         return 1
