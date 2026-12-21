@@ -35,7 +35,9 @@ Reglas probadas:
 2. **No uses `--mode plan`:** en ese modo Gemini ignora lo que le pides y responde sobre
    sus propias instrucciones.
 3. **El contexto va dentro de la instrucción.** Gemini no lee `CLAUDE.md`. Si la tarea
-   depende de reglas del proyecto, pégalas en la instrucción. Para pasarle un texto:
+   depende de reglas del proyecto, pégalas en la instrucción. Las reglas que valen para
+   todo (idioma, no tocar producción, no borrar) pueden vivir en `~/.gemini/GEMINI.md`:
+   Gemini las carga solo. Para pasarle un texto:
    `T="$(cat archivo)"` y mételo en el `-p`.
 4. **Carpetas fuera del proyecto:** `--add-dir <ruta>` (se puede repetir).
 5. **Modelo:** hay uno por defecto. Para algo pesado o rápido, cámbialo con `--model <id>`;

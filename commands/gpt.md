@@ -29,7 +29,9 @@ Reglas probadas:
    escribir nada.
 2. **Siempre `< /dev/null`:** si no, se queda esperando texto.
 3. **El contexto va dentro de la instrucción.** Codex lee `AGENTS.md`, no `CLAUDE.md`. Si la
-   tarea depende de reglas del proyecto, pégalas en la instrucción.
+   tarea depende de reglas del proyecto, pégalas en la instrucción. Las reglas que valen
+   para todo (idioma, no tocar producción, no borrar) pueden vivir en `~/.codex/AGENTS.md`:
+   Codex las carga solo y ya no hay que pegarlas en cada encargo.
 4. **Carpetas extra:** `--add-dir <ruta>`.
 5. **Modelo:** usa el de `~/.codex/config.toml`. Para cambiarlo: `-m <modelo>` o
    `-c model_reasoning_effort="high"`.
